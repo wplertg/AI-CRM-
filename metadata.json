@@ -1,0 +1,6 @@
+{
+  "name": "Nexus CRM",
+  "description": "An AI-powered corporate CRM for intelligent customer profile analysis, predictive tag generation, behavioral timelines, and smart campaign rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
